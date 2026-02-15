@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header_container">
+            <div class="left">
+                <a href="/">Главная</a>
+				<a href="/src/pages/all-wallets/">Мои кошельки</a>
+				<a href="/src/pages/transacts/">Мои транзакции</a>
+            </div>
+            <div class="right">
+                <a href="#" class="emaili">alexadams@google.com</a>
+                <img src="../../../public/log-out (1) 1.png" alt="" class="header_img" />
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <div id="app" class="container">
+            <main>
+                <div class="title-box">
+                    <h1 class="title">Мои кошельки</h1>
+                    <a href="#" class="emaili email">alexadams@google.com</a>
+                </div>
+
+                <div class="my-wallets">
+                    <div class="card-box">
+                        <div class="card">
+                            <h3 class="type">VISA</h3>
+                            <p class="value">RUB</p>
+                        </div>
+                        <div class="card">
+                            <h3 class="type">VISA</h3>
+                            <p class="value">RUB</p>
+                        </div>
+                        <div class="card">
+                           <h3 class="type">VISA</h3>
+                            <p class="value">RUB</p>
+                        </div>
+                        <div class="card">
+                            <h3 class="type">VISA</h3>
+                            <p class="value">RUB</p>
+                        </div>
+                        <div class="card">
+                           <h3 class="type">VISA</h3>
+                            <p class="value">RUB</p>
+                        </div>
+                        <div class="card">
+                            <h3 class="type">VISA</h3>
+                            <p class="value">RUB</p>
+                        </div>
+                        <div class="card">
+                            <h3 class="type">VISA</h3>
+                            <p class="value">RUB</p>
+                        </div>
+                    </div>
+
+                    <button class="add">Добавить</button>
+
+                    <div class="overlay" id="overlay">
+                        <div class="modal">
+                            <form name="add_wallet">
+                                <h2>Выбор параметров</h2>
+
+                                <div class="field">
+                                    <label for="cardType">Тип карты</label>
+                                    <select id="cardType" name="type">
+                                        <option value="">Выберите тип карты</option>
+                                        <option value="HUMO">HUMO</option>
+                                        <option value="VISA">VISA</option>
+                                        <option value="MASTERCARD">Mastercard</option>
+                                    </select>
+                                </div>
+
+                                <div class="field">
+                                    <label for="currency">Валюта</label>
+                                    <select id="currency" name="value">
+                                        <option value="">Выберите валюту</option>
+                                        <option value="UZS">UZS</option>
+                                        <option value="USD">USD</option>
+                                        <option value="EUR">EUR</option>
+                                    </select>
+                                </div>
+
+                                <div class="actions">
+                                    <button class="btn btn-close" id="closeModal" type="button">Отмена</button>
+                                    <button class="btn btn-save" id="save" type="button">Сохранить</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+
+
+        <script type="module" src="script.js"></script>
+</body>
+
+</html>
